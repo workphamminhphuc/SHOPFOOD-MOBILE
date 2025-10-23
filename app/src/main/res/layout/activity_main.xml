@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:background="@drawable/bground"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign in to Continue"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:translationX="120sp"
+            android:translationY="250sp"
+            android:textStyle="bold"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcom Back!"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:translationX="110sp"
+            android:translationY="180sp"
+            android:textStyle="bold"
+            />
+        <EditText
+            android:id="@+id/editTextText"
+            android:layout_width="286dp"
+            android:layout_height="wrap_content"
+            android:drawableStart="@android:drawable/sym_action_email"
+            android:layout_margin="10dp"
+            android:background="@color/white"
+            android:ems="10"
+            android:hint="Email"
+            android:inputType="text"
+            android:padding="10dp"
+            android:translationX="60sp"
+            android:translationY="220sp" />
+
+        <EditText
+            android:id="@+id/editTextTextPassword"
+            android:layout_width="287dp"
+            android:layout_height="wrap_content"
+            android:drawableStart="@android:drawable/ic_lock_idle_lock"
+            android:layout_margin="10dp"
+            android:background="@color/white"
+            android:ems="10"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="10dp"
+            android:translationX="60sp"
+            android:translationY="210dp" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account?"
+            android:textColor="@color/black"
+            android:translationX="55sp"
+            android:translationY="425sp" />
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="SIGN IN"
+            android:textSize="15sp"
+            android:textColor="@color/white"
+            android:translationX="60sp"
+            android:translationY="230sp" />
+
+        <Button
+            android:id="@+id/register"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign up"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:translationX="250sp"
+            android:translationY="350sp" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="140dp"
+            android:layout_height="120dp"
+            android:translationX="130dp"
+            android:translationY="-250dp"
+            app:srcCompat="@drawable/avatar" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot password?"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:translationX="250sp"
+            android:translationY="-20sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="or sign with"
+            android:textColor="@color/black"
+            android:textSize="12sp"
+            android:translationX="180sp"
+            android:translationY="50sp"
+            />
+        <ImageView
+            android:id="@+id/faceBook"
+            android:layout_width="50dp"
+            android:layout_height="80dp"
+            android:translationX="130dp"
+            android:translationY="50dp"
+            app:srcCompat="@drawable/facebook"
+            />
+        <ImageView
+            android:id="@+id/instagram"
+            android:layout_width="50dp"
+            android:layout_height="80dp"
+            android:translationX="240dp"
+            android:translationY="-30dp"
+            app:srcCompat="@drawable/instagram"
+            />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
